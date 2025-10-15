@@ -1,0 +1,24 @@
+{
+  "line_channel_access_token": "YOUR_LINE_TOKEN_HERE",
+  "line_user_id": "YOUR_LINE_USER_ID_HERE",
+  "discord_token": "YOUR_DISCORD_BOT_TOKEN_HERE",
+  "discord_user_id": YOUR_DISCORD_USER_ID_HERE,
+  "check_interval": 2,
+  "sudden_change_threshold_percent": 0.7,
+  "sudden_change_window_seconds": 180,
+  "sudden_change_alert_cooldown": 5,
+  "cryptocurrencies": [
+    {
+      "symbol": "ETHUSDT",
+      "threshold_above": 4200,
+      "threshold_below": 4000,
+      "ladder_step_usd": 50
+    },
+    {
+      "symbol": "BTCUSDT",
+      "threshold_above": 114000,
+      "threshold_below": 110000,
+      "ladder_step_usd": 2000
+    }
+  ]
+}
